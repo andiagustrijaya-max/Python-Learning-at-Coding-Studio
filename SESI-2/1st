@@ -1,0 +1,13 @@
+#ini baris komentar
+#biasanya sebagi deskripsio/dokumentasi
+# matiin kodingan dengan komentar
+# tidak ke print klo komentar
+#print ("halo")
+#ini single komentar >> baris komentar hanya 1 orang bukan sharing
+#bisa sharing komen pakai multiple komentar dengan tanda dibawah ini dan tidak perlu pakai tanda pagar
+"""
+multiple line kmentar
+baris1
+baris 2
+""" 
+#harus ditutup dengan tanda 3 ini lagi
